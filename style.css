@@ -1,0 +1,131 @@
+/* .hover::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background: #0ff;
+  border-radius: 2px;
+  transition: 0.4s;
+}
+.hover:hover::after {
+  width: 100%;
+} */
+/* .t_d:hover{
+    text-decoration: underline;
+    color:black;
+    transform: 1s ease-in-out ;
+} */
+
+
+/*.a {
+  text-decoration: none;
+  position: relative;
+}
+
+a::before,
+a::after {
+  content: "";
+  position: absolute;
+  background-color:rgb(16, 236, 236);
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  transition: width 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+a::before {
+  left: 0;
+}
+
+a::after {
+  right: 0;
+}
+
+a:hover::before,
+a:hover::after {
+  width: 100%;
+}*/
+
+a {
+  text-decoration: none;
+  position: relative;
+}
+
+a::before,
+a::after {
+  content: "";
+  position: absolute;
+  display: block;
+  border: 0 solid transparent;
+  width: 0%;
+  height: 0%;
+  transition: all 0.5s ease;
+}
+
+a::after {
+  top: 0;
+  left: 0;
+  border-top: 2px solid transparent;
+  border-left: 2px solid transparent;
+}
+
+a::before {
+  right: 0;
+  bottom: 0;
+  border-bottom: 2px solid transparent;
+  border-right: 2px solid transparent;
+}
+
+a:hover::before,
+a:hover::after {
+  width: 100%;
+  height: 100%;
+  border-color:black;
+}
+/* navigation */
+.navbar {
+    display: flex;
+    align-items: right;
+    justify-content: space-between;
+    
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+}
+
+.img-fluid border{
+  border: 5px double black;
+}
+
+.text{
+  text-align: left;
+  text-decoration:overline;
+  display: flex;
+  justify-content:left;
+  font-family: 'Times New Roman', Times, serif;
+  perspective: 20px;
+  transform-origin: bottom;
+  animation-duration: 10s;
+  animation-delay: 2s;
+
+  
+}
+
+/* .text-center{
+  text-decoration: underline;
+  color: black;
+} */
+.text1{
+  text-decoration: underline;
+  color: black;
+}
